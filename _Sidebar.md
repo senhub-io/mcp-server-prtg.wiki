@@ -1,11 +1,12 @@
 # Documentation
 
-## Main
-* [Home](Home)
+## Getting Started
+* [🏠 Home](Home)
+* [📥 Installation](INSTALLATION)
+* [⚙️ Configuration](CONFIGURATION)
+* [🖥️ Claude Desktop Setup](CLAUDE_DESKTOP_CONFIG)
 
-* [Claude Desktop Config](CLAUDE_DESKTOP_CONFIG)
-* [Configuration](CONFIGURATION)
-* [Installation](INSTALLATION)
-* [Tools](TOOLS)
-* [Troubleshooting](TROUBLESHOOTING)
-* [Usage](USAGE)
+## Using the Server
+* [🚀 Usage Guide](USAGE)
+* [🔧 Available Tools](TOOLS)
+* [🔍 Troubleshooting](TROUBLESHOOTING)
