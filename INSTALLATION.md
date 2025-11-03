@@ -1,4 +1,3 @@
-# Installation Guide
 
 Complete installation guide for MCP Server PRTG on different platforms.
 

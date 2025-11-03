@@ -1,4 +1,3 @@
-# Troubleshooting Guide
 
 Common issues and their solutions for MCP Server PRTG.
 

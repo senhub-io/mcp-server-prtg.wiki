@@ -1,4 +1,3 @@
-# MCP Tools Reference
 
 Complete reference documentation for all 15 MCP tools provided by MCP Server PRTG.
 

@@ -1,4 +1,3 @@
-# Claude Desktop Configuration
 
 This guide explains how to configure Claude Desktop to connect to your MCP Server PRTG instance using `mcp-remote`.
 

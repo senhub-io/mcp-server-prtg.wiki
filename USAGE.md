@@ -1,4 +1,3 @@
-# Usage Guide
 
 This guide covers how to use MCP Server PRTG with MCP Client, direct API access, and integration examples.
 
